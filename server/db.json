@@ -1,0 +1,36 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "json-server",
+      "image": "s",
+      "status": true,
+      "date": "02/02/2006",
+      "content": "s"
+    },
+    {
+      "id": 2,
+      "title": "json-server",
+      "image": "s",
+      "status": true,
+      "date": "02/02/2006",
+      "content": "s"
+    },
+    {
+      "id": 3,
+      "title": "json-server",
+      "image": "s",
+      "status": true,
+      "date": "02/02/2006",
+      "content": "s"
+    },
+    {
+      "title": "ccc",
+      "image": "https://i1.sndcdn.com/artworks-LnI9FRmo4PxMzXVl-6Tt0vQ-t500x500.jpg",
+      "date": "18/9/2025",
+      "status": true,
+      "content": "c",
+      "id": 4
+    }
+  ]
+}

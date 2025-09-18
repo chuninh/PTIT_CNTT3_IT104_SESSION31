@@ -1,0 +1,1 @@
+export const api_getAllPost=" http://localhost:8000/posts"
